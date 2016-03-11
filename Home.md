@@ -54,10 +54,11 @@ A standard brain MRI can be taken from 3 views: Sagittal(from the side). Transve
 
 ![](https://lh3.googleusercontent.com/-tQkDf5nY8o4/VuI3b7SuA7I/AAAAAAAAAfw/oSq0YCucji4acZGIMPlAyarDisij_XQWQ/s0/brains.jpg)
 
-Figure 1: Reference Diagram for localized brain structures in MRI Images vs. Saliency map for final model, patients without dementia, amd patients with dementia in three views(horizontal,transverse,sagittal)
+Figure 1: Reference Diagram for localized brain structures in MRI Images vs. Saliency map for final model, patients with dementia, add patients without dementia in three views(horizontal,transverse,sagittal)
 
 By comparing the images:
 
+*   From the data within the column of patients without dementia we can see regions of interest that the model is looking at to determine what regions are indicative of dementia.
 *   From the 2nd column of images(final map) we see that the model is actually paying attention to most of the brain with a special focus on the hippocampus and midbrain areas in the horizontal and transverse views, which matches clinical research.
 *   From the 3rd column (patients w/o dementia) the model highlights parts of the occipital lobe and cerebellum (horizontal), (),frontal lobe and cerebellum(sagittal).
 *   From the 4th column (patients w/ dementia) the model highlights the hippocampus, midbrain, and ventricle areas (horizontal and transverse) and the hippocampus and occipital lobe in the sagittal view.
