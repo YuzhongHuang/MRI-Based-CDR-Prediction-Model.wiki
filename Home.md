@@ -75,9 +75,9 @@ To use our model refer to the ReadMe in our [github_repository](https://github.c
 
 ## Project Members:
 
-Wilson Tang
-
 Yuzhong Huang
+
+Wilson Tang
 
 #### Citations and References
 
